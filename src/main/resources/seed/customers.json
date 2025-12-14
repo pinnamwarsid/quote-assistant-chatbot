@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Amazon India",
+    "industry": "E-Commerce",
+    "country": "India",
+    "contactEmail": "partnerships@amazon.in",
+    "active": true
+  },
+  {
+    "name": "Rakuten Japan",
+    "industry": "E-Commerce",
+    "country": "Japan",
+    "contactEmail": "enterprise@rakuten.co.jp",
+    "active": true
+  },
+  {
+    "name": "Deutsche Bank",
+    "industry": "Banking",
+    "country": "Germany",
+    "contactEmail": "it-services@db.com",
+    "active": true
+  },
+  {
+    "name": "Toyota Motor Corporation",
+    "industry": "Automotive",
+    "country": "Japan",
+    "contactEmail": "it-procurement@toyota.co.jp",
+    "active": true
+  },
+  {
+    "name": "Tata Consultancy Services",
+    "industry": "IT Services",
+    "country": "India",
+    "contactEmail": "vendor-management@tcs.com",
+    "active": true
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Tokyo",
+    "city": "Tokyo",
+    "country": "Japan",
+    "region": "Asia-Pacific",
+    "timezone": "Asia/Tokyo"
+  },
+  {
+    "name": "Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "region": "Asia-Pacific",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "name": "London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "timezone": "Europe/London"
+  },
+  {
+    "name": "New York",
+    "city": "New York",
+    "country": "United States",
+    "region": "North America",
+    "timezone": "America/New_York"
+  },
+  {
+    "name": "Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "region": "Asia-Pacific",
+    "timezone": "Asia/Singapore"
+  },
+  {
+    "name": "Frankfurt",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "region": "Europe",
+    "timezone": "Europe/Berlin"
+  }
+]

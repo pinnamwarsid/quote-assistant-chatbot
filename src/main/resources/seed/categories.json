@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Standard",
+    "description": "Standard tier for basic requirements with essential features",
+    "tier": "STANDARD",
+    "discountPercentage": 0.0
+  },
+  {
+    "name": "Premium",
+    "description": "Premium tier with enhanced features and priority support",
+    "tier": "PREMIUM",
+    "discountPercentage": 10.0
+  },
+  {
+    "name": "Enterprise",
+    "description": "Enterprise tier with full features, dedicated support, and SLA",
+    "tier": "ENTERPRISE",
+    "discountPercentage": 15.0
+  },
+  {
+    "name": "Government",
+    "description": "Special tier for government and public sector organizations",
+    "tier": "GOVERNMENT",
+    "discountPercentage": 20.0
+  }
+]

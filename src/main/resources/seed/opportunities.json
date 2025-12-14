@@ -1,0 +1,42 @@
+[
+  {
+    "name": "SD-WAN Deployment",
+    "description": "Enterprise-wide software-defined wide area network implementation",
+    "customerId": null,
+    "status": "OPEN",
+    "estimatedValue": 500000.0,
+    "expectedCloseDate": null
+  },
+  {
+    "name": "Cloud Migration",
+    "description": "Migration of legacy systems to cloud infrastructure",
+    "customerId": null,
+    "status": "OPEN",
+    "estimatedValue": 750000.0,
+    "expectedCloseDate": null
+  },
+  {
+    "name": "Digital Transformation Initiative",
+    "description": "Comprehensive digital transformation across all business units",
+    "customerId": null,
+    "status": "IN_PROGRESS",
+    "estimatedValue": 1200000.0,
+    "expectedCloseDate": null
+  },
+  {
+    "name": "Security Audit and Remediation",
+    "description": "Full security assessment with implementation of remediation measures",
+    "customerId": null,
+    "status": "OPEN",
+    "estimatedValue": 300000.0,
+    "expectedCloseDate": null
+  },
+  {
+    "name": "Data Center Modernization",
+    "description": "Upgrade and modernization of existing data center infrastructure",
+    "customerId": null,
+    "status": "OPEN",
+    "estimatedValue": 950000.0,
+    "expectedCloseDate": null
+  }
+]

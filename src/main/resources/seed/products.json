@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Insurance",
+    "description": "Comprehensive insurance solutions for enterprises",
+    "category": "Financial Services",
+    "active": true
+  },
+  {
+    "name": "Loans",
+    "description": "Enterprise lending and credit facilities",
+    "category": "Financial Services",
+    "active": true
+  },
+  {
+    "name": "Credit Cards",
+    "description": "Corporate credit card programs and management",
+    "category": "Financial Services",
+    "active": true
+  },
+  {
+    "name": "Cloud Infrastructure",
+    "description": "Enterprise cloud hosting and infrastructure services",
+    "category": "IT Services",
+    "active": true
+  },
+  {
+    "name": "Cybersecurity",
+    "description": "Advanced security solutions and threat protection",
+    "category": "IT Services",
+    "active": true
+  }
+]
